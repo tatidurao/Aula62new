@@ -1,0 +1,35 @@
+{
+  "expo": {
+    "name": "weatherappprofe",
+    "slug": "snack-f16f7e43-5190-4af3-a6cd-4cd4d340a6db",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#ffffff"
+      },
+      "edgeToEdgeEnabled": true,
+      "package": "com.tatiladurao.snackf16f7e4351904af3a6cd4cd4d340a6db"
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "f1e67d4e-e321-408b-badc-18d9e94082b9"
+      }
+    }
+  }
+}
